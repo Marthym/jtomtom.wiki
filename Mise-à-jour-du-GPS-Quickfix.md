@@ -1,4 +1,3 @@
-## Mise à jour du GPS Quickfix
 Le GPSQuickFix est une fonctionnalité des GPS Tomtom (et sans doute des autres mais j’ai qu’un TT) qui permet à l’appareil de trouver les satellites très rapidement. On installe sur le GPS des fichiers "éphémérides" qui contiennent la position de tout les satellites GPS disponible. Grâce à ces informations, le GPS est capable de les localisés rapidement.<br/>
 Le problème est que les satellites bougent et donc les données contenu dans les éphémérides ne sont valable que peu de temps (7 jours pour être précis). jTomtom va donc vous permettre d’actualiser ces fichiers simplement.
 
@@ -21,7 +20,7 @@ Si le QuickFix n’a jamais été mis à jour sur votre GPS, jTomtom va alors vo
 Si vous connaissez avec certitude le type de chipset de votre GPS, vous pouvez l’indiquer dans cette fenêtre. Si par contre, vous n’en savez rien, choisissez le bouton à cet effet. jTomtom va alors essayé de déterminer tout seul quel est votre chipset à partir du numéro de série de votre GPS. Tout les GPS n’étant pas encore répertorié, il est possible que le chipset ne soit pas trouvé dans ce cas, jTomtom fera la mise à jour avec tout les fichiers possible.<br/>
 jTomtom vérifie le chipset choisit en fonction de votre GPS. Si le chipset lui semble mal configuré, il vous le signale pas le message d’erreur. Vous pouvez alors cliquer sur "Supprimer" puis sur le bouton "Je sais pas" de la fenêtre suivante. jTomtom reconfigure alors correctement votre GPS et le met à jour avec les bons fichiers.
 
-### ? Chipset non reconnu ?
+## ? Chipset non reconnu ?
 Il peu arriver que vous tombiez sur cette erreur. Pour comprendre, il faut savoir qu’il existe deux chipsets sur les Tomtom, le Globale Locate et le SiRFstarIII. Selon le chipset, les fichiers à mettre à jour pour le QuickFix sont différents. A ce jour, le seul moyen qu’a jTomtom de savoir quel est le chipset du GPS est de regarder quel sont les fichiers présent sur le GPS et d’en déduire le chipset.<br/>
 Seulement, si le Quickfix n’a jamais été installé ou si vous avez fait un reset de votre GPS, le répertoire "ephem" contenant les fichiers est vide. jTomtom ne sais alors pas quel est votre chipset.
 
