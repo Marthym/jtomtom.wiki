@@ -1,4 +1,4 @@
-Le code source de jTomtom est téléchargeable. Vous pouvez aussi le récupérer via Github à l’adresse git@github.com:Marthym/jtomtom.git
+Le code source de jTomtom est téléchargeable. Vous pouvez aussi le récupérer via Github à l’adresse `git@github.com:Marthym/jtomtom.git`
 
 ## Librairies externe
 Pour écrire jTomtom j’ai utilisé des librairies qui ne sont pas fournie avec le source mais que vous pouvez trouvé dans la jar de jTomtom ou télécharger sur le site de leurs éditeurs :
